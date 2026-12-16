@@ -1,0 +1,15 @@
+{
+  "model": "ibm-granite/granite-3.3-2b-instruct",
+  "tag": "granite-3.3-2b-instruct",
+  "load_4bit": false,
+  "dtype": "float16",
+  "set": "short",
+  "prompt": "neutral",
+  "n_rows": 1320,
+  "batch_size": 16,
+  "seconds": 101.7,
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "python": "3.13.18",
+  "gpu": "Tesla T4"
+}

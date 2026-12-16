@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & Qwen-1.5B & Qwen-3B & Qwen-7B & Granite-2B \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Phrase removed: ``net income'' $\rightarrow$ ``net earnings''}} \\
+\textsc{Ans} (accuracy) & 100.0 $\rightarrow$ 91.7 & 100.0 $\rightarrow$ 98.3 & 100.0 $\rightarrow$ 95.0 & 100.0 $\rightarrow$ 100.0 \\
+Period near & 31.7 $\rightarrow$ 15.8 & 1.7 $\rightarrow$ 1.7 & 1.7 $\rightarrow$ 0.0 & 27.5 $\rightarrow$ 12.5 \\
+Entity near & 51.7 $\rightarrow$ 25.8 & 5.8 $\rightarrow$ 0.0 & 0.8 $\rightarrow$ 0.0 & 73.3 $\rightarrow$ 30.8 \\
+Scope near & 90.8 $\rightarrow$ 56.7 & 95.0 $\rightarrow$ 36.7 & 85.0 $\rightarrow$ 20.8 & 100.0 $\rightarrow$ 78.3 \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Phrase kept, different quantity}} \\
+Taxes on net income & 19.2 & 5.8 & 0.0 & 24.2 \\
+Dividends paid out of net income & 25.0 & 8.3 & 0.0 & 28.3 \\
+\bottomrule
+\end{tabular}
+\caption{Lexical-cue controls (substitution rate, \%; accuracy for \ans{}; default question, \instructed{}). The presence baselines, whose labels lack the phrase, are at 0.0 for every model.}
+\label{tab:lex}
+\end{table*}

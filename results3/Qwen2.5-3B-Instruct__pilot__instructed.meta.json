@@ -1,0 +1,15 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "tag": "Qwen2.5-3B-Instruct",
+  "load_4bit": false,
+  "dtype": "float16",
+  "set": "pilot",
+  "prompt": "instructed",
+  "n_rows": 456,
+  "batch_size": 16,
+  "seconds": 36.6,
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "python": "3.13.18",
+  "gpu": "Tesla T4"
+}

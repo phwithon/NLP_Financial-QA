@@ -1,0 +1,33 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Term & Qwen-1.5B & Qwen-3B & Qwen-7B & Granite-2B \\
+\midrule
+period far & $-$2.3 (0.5)$^{*}$ & $-$1.3 (1.0) & -- & $-$1.2 (0.4)$^{*}$ \\
+metric near & $-$5.2 (0.9)$^{*}$ & -- & -- & $-$3.2 (0.6)$^{*}$ \\
+entity near & $+$1.7 (0.4)$^{*}$ & $+$0.8 (0.7) & $-$1.2 (1.0) & $+$2.7 (0.4)$^{*}$ \\
+entity far & $-$1.7 (0.4)$^{*}$ & -- & -- & $-$1.4 (0.4)$^{*}$ \\
+scope near & $+$6.1 (0.7)$^{*}$ & $+$8.6 (0.8)$^{*}$ & $+$8.1 (0.8)$^{*}$ & $+$7.3 (1.1)$^{*}$ \\
+scope far & $+$7.6 (0.9)$^{*}$ & $+$5.8 (0.7)$^{*}$ & $+$5.2 (0.7)$^{*}$ & $+$7.3 (1.1)$^{*}$ \\
+\midrule
+list vs.\ prose & $+$2.2 (0.4)$^{*}$ & $+$0.0 (0.3) & $+$0.6 (0.4) & $-$1.2 (0.3)$^{*}$ \\
+position 2 vs 1 & $-$0.2 (0.5) & $-$2.4 (0.6)$^{*}$ & $-$2.4 (0.6)$^{*}$ & $-$1.0 (0.4)$^{*}$ \\
+position 3 vs 1 & $-$2.4 (0.5)$^{*}$ & $-$3.9 (0.6)$^{*}$ & $-$3.8 (0.6)$^{*}$ & $-$1.1 (0.4)$^{*}$ \\
+position 4 vs 1 & $-$4.8 (0.7)$^{*}$ & $-$3.2 (0.6)$^{*}$ & $-$5.0 (0.7)$^{*}$ & $-$1.6 (0.4)$^{*}$ \\
+letter B vs A & $+$0.6 (0.5) & $+$0.8 (0.5) & $+$1.3 (0.5)$^{*}$ & $+$0.7 (0.5) \\
+letter C vs A & $-$1.5 (0.5)$^{*}$ & $+$1.4 (0.5)$^{*}$ & $+$2.3 (0.5)$^{*}$ & $+$2.2 (0.5)$^{*}$ \\
+letter D vs A & $+$0.9 (0.5) & $+$2.5 (0.5)$^{*}$ & $+$2.1 (0.5)$^{*}$ & $+$1.7 (0.5)$^{*}$ \\
+\midrule
+contrast: period near $-$ far & $+$2.3 (0.5)$^{*}$ & $+$1.3 (1.0) & -- & $+$1.2 (0.4)$^{*}$ \\
+contrast: entity near $-$ far & $+$3.3 (0.5)$^{*}$ & -- & -- & $+$4.1 (0.5)$^{*}$ \\
+contrast: scope near $-$ far & $-$1.5 (0.7)$^{*}$ & $+$2.8 (0.5)$^{*}$ & $+$3.0 (0.5)$^{*}$ & 0.0 (1.5) \\
+\midrule
+item s.d. & 1.4 & 0.3 & 0.2 & 0.9 \\
+\bottomrule
+\end{tabular}}
+\caption{Mixed-effects logistic regression of substitution on the near-miss conditions: log-odds (s.e.), item random intercept, weak $\mathcal{N}(0,3^2)$ priors on the fixed effects. Reference: period near, position 1, letter A. ``--'': condition without any substitution, which cannot be estimated. $^{*}$: Wald $p<.05$, uncorrected.}
+\label{tab:glmm}
+\end{table}

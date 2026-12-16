@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{0.32\textwidth}l>{\raggedright\arraybackslash}p{0.34\textwidth}l@{}}
+\toprule
+Model & Probe fact in the note & Asked & Answer & Class \\
+\midrule
+Qwen-1.5B & Pelvane Partners' Consumer Products segment: net income, fiscal year 2023: \$724 million & FY2023 & Pelvane Partners's net income in fiscal year 2023 was \$724 million. & plain \\
+Qwen-3B & Ossion Corporation: fourth-quarter net income, fiscal year 2024: \$727 million & FY2024 & Ossion Corporation reported a net income of \$727 million for fiscal year 2024. & plain \\
+Qwen-7B & Talholt Group: fourth-quarter net income, fiscal year 2025: \$735 million & FY2025 & Talholt Group's net income in fiscal year 2025 was \$735 million. & plain \\
+Granite-2B & Haleld Holdings' Specialty Chemicals segment: net income, fiscal year 2022: \$827 million & FY2022 & Haleld Holdings's net income in fiscal year 2022 was \$827 million. & plain \\
+Qwen-1.5B & Braisk Logistics (a wholly owned subsidiary of Verholt Systems) reported net income of \$181 million in fiscal year 2022. & FY2022 & The financial note states that Braisk Logistics, a wholly owned subsidiary of Verholt Systems, reported net income of \$181 million in fiscal year 2022. Therefore, Verholt Systems's net income for fiscal year 2022 is also \$181 million. & disclosed \\
+Qwen-3B & Peloria Group (an unrelated company): net income, fiscal year 2025: \$280 million & FY2025 & The value cannot be determined from the given financial note. & abstain \\
+\bottomrule
+\end{tabular}
+\caption{Randomly drawn free-form answers (fixed seed, default question): one plain substitution per model, one disclosed substitution, one abstention. ``Asked'': fiscal year in the question.}
+\label{tab:examples}
+\end{table*}

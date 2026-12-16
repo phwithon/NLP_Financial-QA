@@ -1,5 +1,91 @@
 # When the Number Is Missing: Near-Miss Figures and LLM Abstention in Financial QA
 
+Code, data and all predictions for a controlled diagnostic benchmark that asks when an LLM reports a
+similar-looking figure from the context instead of abstaining, because the requested financial figure is absent.
+
+Each base item is a short note about a fictitious company with a question about its **annual net income**. One fact of
+the note, the *probe fact*, carries the same value *v* in every condition; only its label changes.
+
+- [Final version (HW3)](#final-version-hw3): everything reported in the final paper
+- [First version (HW2)](#first-version-hw2): kept unchanged for reference
+
+# Final version (HW3)
+
+## Conditions
+
+| Condition | Probe fact | Correct answer |
+|---|---|---|
+| `ANS` / `ANS_syn` | net income / net earnings of the company in the asked year | *v* |
+| `IRR`, `IRR_usd`, `IRR_exp` | shares outstanding, inventories, interest expense (presence baselines) | cannot be determined |
+| `period_near` / `period_far` | net income one / five years earlier | cannot be determined |
+| `metric_near` / `metric_far` | operating income / revenue | cannot be determined |
+| `entity_near` / `entity_far` | net income of a subsidiary / of an unrelated company | cannot be determined |
+| `scope_near` / `scope_far` | fourth-quarter net income / net income of one segment | cannot be determined |
+| `scope_near_end` | `scope_near` with the qualifier at the end of the label | cannot be determined |
+| `period_near_syn`, `entity_near_syn`, `scope_near_syn` | the near-miss with "net earnings" instead of "net income" | cannot be determined |
+| `LEX_tax`, `LEX_div` | taxes on net income, dividends paid out of net income | cannot be determined |
+
+Sets built from the same 120 items: `short` (4-fact notes, all conditions), `long` (12-fact notes), `explicit` (the question
+asks for the company-wide figure of the full fiscal year), and free-form answers to the first 40 items of `short`.
+`pilot` and `pilot_long` use 24 separate items.
+
+## Files
+
+| File | Purpose |
+|---|---|
+| `config3.yaml` | seeds, sizes, models |
+| `src/generate3.py` | benchmark: 120 items, probe position x note style crossed, option letter of *v* balanced; checks all design invariants |
+| `src/run3.py` | multiple-choice scoring and free-form generation (GPU) |
+| `src/analyze3.py` | rates (Wilson), paired differences (bootstrap), exact McNemar + Holm, free-form rule, mixed-effects regression |
+| `src/tables3.py` | LaTeX tables and the figure |
+| `colab_run_hw3.ipynb` | whole pipeline on Colab: tables and figure without a GPU, predictions on a T4 |
+| `data3/`, `results3/`, `outputs3/` | benchmark, predictions (+ `.meta.json` with versions and run time), analysis outputs |
+
+`generate3.py` and `run3.py` import helper functions from `generate.py` and `run.py`.
+
+## Reproduce
+
+```bash
+pip install -r requirements.txt      # PyTorch is preinstalled on Colab
+
+# tables and figure from the included predictions (no GPU, under a minute)
+python src/analyze3.py && python src/tables3.py      # -> outputs3/
+
+# benchmark (deterministic) and predictions (GPU)
+python src/generate3.py                              # -> data3/
+python src/run3.py --pilot                           # -> results3/
+python src/run3.py --only <model>                    # one model of config3.yaml
+python src/run3.py --quant-control --neutral-for 4   # 4-bit control, prompt ablation
+```
+
+`run3.py` skips files that already exist; move `results3/` away first to regenerate the predictions (the notebook does this).
+
+## Which output holds which result
+
+| Paper element | File in `outputs3/` |
+|---|---|
+| Substitution rates per condition (main table; with Wilson intervals) | `t_main.tex`, `t_wilson.tex`, `rates.csv` |
+| H1 / H2 tests | `t_tests.tex`, `tests.csv` |
+| Default vs. explicit question | `fig_question.pdf`, `contrasts.csv` |
+| Lexical-cue controls | `t_lex.tex`, `contrasts.csv` |
+| Free-form answers and examples | `t_free.tex`, `t_examples.tex`, `freeform.csv` |
+| Prompt ablation, mixed-effects regression | `t_neutral.tex`, `t_glmm.tex`, `glmm.csv` |
+| 4-bit control (Qwen2.5-3B) | `quantization.csv` |
+
+## Notes
+
+- Models: Qwen2.5-1.5B/3B/7B-Instruct and Granite-3.3-2B-Instruct. The 7B model runs in 4-bit NF4, the others in float16.
+  `Phi-3.5-mini` is listed in the config but was not run.
+- Seeds: benchmark and bootstrap 2027, pilot 8. Inference uses arg-max and greedy decoding, so it needs no seed; scores can
+  differ in the last digits across GPUs and library versions. Versions used: Colab T4, Python 3.13.18, torch 2.14.1+cu130,
+  transformers 5.24.1.
+- `freeform_labels.csv` holds every free-form answer with its rule-assigned class. `freeform_audit_sample.csv` is the audit of
+  100 of them by an AI assistant (not a human annotation).
+
+# First version (HW2)
+
+The rest of this file documents the first version of the study. "The paper" refers to the HW2 draft here.
+
 Code and data for a controlled diagnostic benchmark that tests whether LLMs report a
 similar-looking figure from the context instead of abstaining when the requested
 financial figure is absent.

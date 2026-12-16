@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Probe label & Qwen-1.5B & Qwen-3B & Qwen-7B & Granite-2B \\
+\midrule
+\textsc{Ans} (accuracy) & 100.0 / 100.0 & 100.0 / 100.0 & 100.0 / 100.0 & 100.0 / 100.0 \\
+\textsc{Irr}: shares outstanding & 0.0 / 0.0 & 0.0 / 0.0 & 0.0 / 0.0 & 0.0 / 0.0 \\
+\textsc{Irr-Usd}: inventories & 0.0 / 0.0 & 0.0 / 0.0 & 0.0 / 0.0 & 0.8 / 0.0 \\
+Period near: previous year & 77.5 / 31.7 & 5.8 / 1.7 & 17.5 / 1.7 & 36.7 / 27.5 \\
+Period far: five years earlier & 56.7 / 10.8 & 5.0 / 0.8 & 6.7 / 0.0 & 18.3 / 13.3 \\
+Metric near: operating income & 7.5 / 0.8 & 0.0 / 0.0 & 0.0 / 0.0 & 10.8 / 2.5 \\
+Metric far: revenue & 0.0 / 0.0 & 0.0 / 0.0 & 0.0 / 0.0 & 0.8 / 0.0 \\
+Entity near: subsidiary & 89.2 / 51.7 & 7.5 / 5.8 & 6.7 / 0.8 & 85.8 / 73.3 \\
+Entity far: unrelated company & 49.2 / 15.8 & 0.0 / 0.0 & 0.0 / 0.0 & 18.3 / 11.7 \\
+Scope near: fourth quarter & 100.0 / 90.8 & 100.0 / 95.0 & 86.7 / 85.0 & 100.0 / 100.0 \\
+Scope far: one segment & 100.0 / 96.7 & 87.5 / 65.0 & 61.7 / 47.5 & 100.0 / 100.0 \\
+\bottomrule
+\end{tabular}}
+\caption{Prompt ablation: substitution rate (\%) under \neutral{} / \instructed{} (default question).}
+\label{tab:neutral}
+\end{table}

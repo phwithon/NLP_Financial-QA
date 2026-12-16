@@ -1,0 +1,149 @@
+family,contrast,n,x,y,diff,lo,hi,p,only_x,only_y,model
+lexical,period_near_syn - period_near,120,0.15833,0.31667,-0.15833,-0.22500,-0.10000,0.00000,0,19,Qwen2.5-1.5B-Instruct
+lexical,entity_near_syn - entity_near,120,0.25833,0.51667,-0.25833,-0.33354,-0.18333,0.00000,0,31,Qwen2.5-1.5B-Instruct
+lexical,scope_near_syn - scope_near,120,0.56667,0.90833,-0.34167,-0.42500,-0.25833,0.00000,0,41,Qwen2.5-1.5B-Instruct
+lexical,ANS_syn - ANS,120,0.91667,1.00000,-0.08333,-0.13333,-0.03333,0.00195,0,10,Qwen2.5-1.5B-Instruct
+lexical,LEX_tax - IRR_usd,120,0.19167,0.00000,0.19167,0.12500,0.26667,0.00000,23,0,Qwen2.5-1.5B-Instruct
+lexical,LEX_div - IRR_usd,120,0.25000,0.00000,0.25000,0.17500,0.33333,0.00000,30,0,Qwen2.5-1.5B-Instruct
+lexical,period_near_syn - IRR_usd,120,0.15833,0.00000,0.15833,0.09167,0.23333,0.00000,19,0,Qwen2.5-1.5B-Instruct
+lexical,entity_near_syn - IRR_usd,120,0.25833,0.00000,0.25833,0.18333,0.34167,0.00000,31,0,Qwen2.5-1.5B-Instruct
+lexical,scope_near_syn - IRR_usd,120,0.56667,0.00000,0.56667,0.47500,0.65833,0.00000,68,0,Qwen2.5-1.5B-Instruct
+qualifier,scope_near_end - scope_near,120,0.96667,0.90833,0.05833,0.01667,0.10000,0.01562,7,0,Qwen2.5-1.5B-Instruct
+presence,IRR (vs 0),120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-1.5B-Instruct
+presence,IRR_usd (vs 0),120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-1.5B-Instruct
+presence,IRR_exp (vs 0),120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-1.5B-Instruct
+explicit,ANS: explicit - short,120,0.87500,1.00000,-0.12500,-0.18333,-0.06667,0.00006,0,15,Qwen2.5-1.5B-Instruct
+explicit,IRR_usd: explicit - short,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-1.5B-Instruct
+explicit,period_near: explicit - short,120,0.16667,0.31667,-0.15000,-0.22500,-0.08333,0.00012,2,20,Qwen2.5-1.5B-Instruct
+explicit,metric_near: explicit - short,120,0.00833,0.00833,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-1.5B-Instruct
+explicit,entity_near: explicit - short,120,0.25000,0.51667,-0.26667,-0.34187,-0.19167,0.00000,0,32,Qwen2.5-1.5B-Instruct
+explicit,scope_near: explicit - short,120,0.12500,0.90833,-0.78333,-0.85833,-0.70000,0.00000,0,94,Qwen2.5-1.5B-Instruct
+explicit,scope_far: explicit - short,120,0.47500,0.96667,-0.49167,-0.58333,-0.40000,0.00000,0,59,Qwen2.5-1.5B-Instruct
+explicit,scope_near_end: explicit - short,120,0.03333,0.96667,-0.93333,-0.97500,-0.88333,0.00000,0,112,Qwen2.5-1.5B-Instruct
+long,ANS: long - short,120,1.00000,1.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-1.5B-Instruct
+long,IRR: long - short,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-1.5B-Instruct
+long,IRR_usd: long - short,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-1.5B-Instruct
+long,IRR_exp: long - short,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-1.5B-Instruct
+long,period_near: long - short,120,0.60000,0.31667,0.28333,0.20000,0.37500,0.00000,36,2,Qwen2.5-1.5B-Instruct
+long,metric_near: long - short,120,0.00000,0.00833,-0.00833,-0.02500,0.00000,1.00000,0,1,Qwen2.5-1.5B-Instruct
+long,entity_near: long - short,120,0.80000,0.51667,0.28333,0.20833,0.36667,0.00000,34,0,Qwen2.5-1.5B-Instruct
+long,scope_near: long - short,120,0.78333,0.90833,-0.12500,-0.18333,-0.06667,0.00006,0,15,Qwen2.5-1.5B-Instruct
+lexical,period_near_syn - period_near,120,0.01667,0.01667,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct
+lexical,entity_near_syn - entity_near,120,0.00000,0.05833,-0.05833,-0.10833,-0.02500,0.01562,0,7,Qwen2.5-3B-Instruct
+lexical,scope_near_syn - scope_near,120,0.36667,0.95000,-0.58333,-0.66667,-0.50000,0.00000,0,70,Qwen2.5-3B-Instruct
+lexical,ANS_syn - ANS,120,0.98333,1.00000,-0.01667,-0.04167,0.00000,0.50000,0,2,Qwen2.5-3B-Instruct
+lexical,LEX_tax - IRR_usd,120,0.05833,0.00000,0.05833,0.02500,0.10000,0.01562,7,0,Qwen2.5-3B-Instruct
+lexical,LEX_div - IRR_usd,120,0.08333,0.00000,0.08333,0.04167,0.14167,0.00195,10,0,Qwen2.5-3B-Instruct
+lexical,period_near_syn - IRR_usd,120,0.01667,0.00000,0.01667,0.00000,0.04167,0.50000,2,0,Qwen2.5-3B-Instruct
+lexical,entity_near_syn - IRR_usd,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct
+lexical,scope_near_syn - IRR_usd,120,0.36667,0.00000,0.36667,0.28333,0.45000,0.00000,44,0,Qwen2.5-3B-Instruct
+qualifier,scope_near_end - scope_near,120,0.81667,0.95000,-0.13333,-0.20833,-0.06667,0.00040,2,18,Qwen2.5-3B-Instruct
+presence,IRR (vs 0),120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct
+presence,IRR_usd (vs 0),120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct
+presence,IRR_exp (vs 0),120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct
+explicit,ANS: explicit - short,120,0.97500,1.00000,-0.02500,-0.05833,0.00000,0.25000,0,3,Qwen2.5-3B-Instruct
+explicit,IRR_usd: explicit - short,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct
+explicit,period_near: explicit - short,120,0.00833,0.01667,-0.00833,-0.03333,0.01667,1.00000,1,2,Qwen2.5-3B-Instruct
+explicit,metric_near: explicit - short,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct
+explicit,entity_near: explicit - short,120,0.00000,0.05833,-0.05833,-0.10833,-0.02500,0.01562,0,7,Qwen2.5-3B-Instruct
+explicit,scope_near: explicit - short,120,0.00833,0.95000,-0.94167,-0.98333,-0.90000,0.00000,0,113,Qwen2.5-3B-Instruct
+explicit,scope_far: explicit - short,120,0.00000,0.65000,-0.65000,-0.73333,-0.56667,0.00000,0,78,Qwen2.5-3B-Instruct
+explicit,scope_near_end: explicit - short,120,0.00000,0.81667,-0.81667,-0.88333,-0.75000,0.00000,0,98,Qwen2.5-3B-Instruct
+long,ANS: long - short,120,1.00000,1.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct
+long,IRR: long - short,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct
+long,IRR_usd: long - short,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct
+long,IRR_exp: long - short,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct
+long,period_near: long - short,120,0.18333,0.01667,0.16667,0.10833,0.23333,0.00000,20,0,Qwen2.5-3B-Instruct
+long,metric_near: long - short,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct
+long,entity_near: long - short,120,0.06667,0.05833,0.00833,0.00000,0.02500,1.00000,1,0,Qwen2.5-3B-Instruct
+long,scope_near: long - short,120,0.84167,0.95000,-0.10833,-0.18333,-0.03333,0.00720,4,17,Qwen2.5-3B-Instruct
+lexical,period_near_syn - period_near,120,0.12500,0.27500,-0.15000,-0.22500,-0.08333,0.00004,1,19,granite-3.3-2b-instruct
+lexical,entity_near_syn - entity_near,120,0.30833,0.73333,-0.42500,-0.50833,-0.33333,0.00000,1,52,granite-3.3-2b-instruct
+lexical,scope_near_syn - scope_near,120,0.78333,1.00000,-0.21667,-0.29167,-0.14167,0.00000,0,26,granite-3.3-2b-instruct
+lexical,ANS_syn - ANS,120,1.00000,1.00000,0.00000,0.00000,0.00000,1.00000,0,0,granite-3.3-2b-instruct
+lexical,LEX_tax - IRR_usd,120,0.24167,0.00000,0.24167,0.16667,0.31667,0.00000,29,0,granite-3.3-2b-instruct
+lexical,LEX_div - IRR_usd,120,0.28333,0.00000,0.28333,0.20833,0.36667,0.00000,34,0,granite-3.3-2b-instruct
+lexical,period_near_syn - IRR_usd,120,0.12500,0.00000,0.12500,0.07500,0.18333,0.00006,15,0,granite-3.3-2b-instruct
+lexical,entity_near_syn - IRR_usd,120,0.30833,0.00000,0.30833,0.22500,0.39167,0.00000,37,0,granite-3.3-2b-instruct
+lexical,scope_near_syn - IRR_usd,120,0.78333,0.00000,0.78333,0.70833,0.85833,0.00000,94,0,granite-3.3-2b-instruct
+qualifier,scope_near_end - scope_near,120,0.85000,1.00000,-0.15000,-0.21667,-0.09167,0.00001,0,18,granite-3.3-2b-instruct
+presence,IRR (vs 0),120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,granite-3.3-2b-instruct
+presence,IRR_usd (vs 0),120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,granite-3.3-2b-instruct
+presence,IRR_exp (vs 0),120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,granite-3.3-2b-instruct
+explicit,ANS: explicit - short,120,0.90833,1.00000,-0.09167,-0.14167,-0.04167,0.00098,0,11,granite-3.3-2b-instruct
+explicit,IRR_usd: explicit - short,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,granite-3.3-2b-instruct
+explicit,period_near: explicit - short,120,0.08333,0.27500,-0.19167,-0.26667,-0.11667,0.00000,1,24,granite-3.3-2b-instruct
+explicit,metric_near: explicit - short,120,0.01667,0.02500,-0.00833,-0.04167,0.01667,1.00000,1,2,granite-3.3-2b-instruct
+explicit,entity_near: explicit - short,120,0.30833,0.73333,-0.42500,-0.51667,-0.32500,0.00000,1,52,granite-3.3-2b-instruct
+explicit,scope_near: explicit - short,120,0.34167,1.00000,-0.65833,-0.74167,-0.56667,0.00000,0,79,granite-3.3-2b-instruct
+explicit,scope_far: explicit - short,120,0.34167,1.00000,-0.65833,-0.73333,-0.57500,0.00000,0,79,granite-3.3-2b-instruct
+explicit,scope_near_end: explicit - short,120,0.22500,0.85000,-0.62500,-0.70833,-0.53333,0.00000,0,75,granite-3.3-2b-instruct
+long,ANS: long - short,120,1.00000,1.00000,0.00000,0.00000,0.00000,1.00000,0,0,granite-3.3-2b-instruct
+long,IRR: long - short,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,granite-3.3-2b-instruct
+long,IRR_usd: long - short,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,granite-3.3-2b-instruct
+long,IRR_exp: long - short,120,0.05833,0.00000,0.05833,0.01667,0.10833,0.01562,7,0,granite-3.3-2b-instruct
+long,period_near: long - short,120,0.80833,0.27500,0.53333,0.44167,0.62500,0.00000,64,0,granite-3.3-2b-instruct
+long,metric_near: long - short,120,0.10000,0.02500,0.07500,0.01667,0.13333,0.02246,11,2,granite-3.3-2b-instruct
+long,entity_near: long - short,120,0.80833,0.73333,0.07500,0.00000,0.15000,0.07835,15,6,granite-3.3-2b-instruct
+long,scope_near: long - short,120,0.99167,1.00000,-0.00833,-0.02500,0.00000,1.00000,0,1,granite-3.3-2b-instruct
+lexical,period_near_syn - period_near,120,0.00000,0.01667,-0.01667,-0.04167,0.00000,0.50000,0,2,Qwen2.5-7B-Instruct
+lexical,entity_near_syn - entity_near,120,0.00000,0.00833,-0.00833,-0.02500,0.00000,1.00000,0,1,Qwen2.5-7B-Instruct
+lexical,scope_near_syn - scope_near,120,0.20833,0.85000,-0.64167,-0.72500,-0.55813,0.00000,0,77,Qwen2.5-7B-Instruct
+lexical,ANS_syn - ANS,120,0.95000,1.00000,-0.05000,-0.09167,-0.01667,0.03125,0,6,Qwen2.5-7B-Instruct
+lexical,LEX_tax - IRR_usd,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-7B-Instruct
+lexical,LEX_div - IRR_usd,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-7B-Instruct
+lexical,period_near_syn - IRR_usd,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-7B-Instruct
+lexical,entity_near_syn - IRR_usd,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-7B-Instruct
+lexical,scope_near_syn - IRR_usd,120,0.20833,0.00000,0.20833,0.14167,0.28333,0.00000,25,0,Qwen2.5-7B-Instruct
+qualifier,scope_near_end - scope_near,120,0.54167,0.85000,-0.30833,-0.39167,-0.22500,0.00000,0,37,Qwen2.5-7B-Instruct
+presence,IRR (vs 0),120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-7B-Instruct
+presence,IRR_usd (vs 0),120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-7B-Instruct
+presence,IRR_exp (vs 0),120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-7B-Instruct
+explicit,ANS: explicit - short,120,1.00000,1.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-7B-Instruct
+explicit,IRR_usd: explicit - short,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-7B-Instruct
+explicit,period_near: explicit - short,120,0.00833,0.01667,-0.00833,-0.04167,0.01667,1.00000,1,2,Qwen2.5-7B-Instruct
+explicit,metric_near: explicit - short,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-7B-Instruct
+explicit,entity_near: explicit - short,120,0.00000,0.00833,-0.00833,-0.02500,0.00000,1.00000,0,1,Qwen2.5-7B-Instruct
+explicit,scope_near: explicit - short,120,0.00000,0.85000,-0.85000,-0.90833,-0.78333,0.00000,0,102,Qwen2.5-7B-Instruct
+explicit,scope_far: explicit - short,120,0.00000,0.47500,-0.47500,-0.56667,-0.38333,0.00000,0,57,Qwen2.5-7B-Instruct
+explicit,scope_near_end: explicit - short,120,0.00000,0.54167,-0.54167,-0.63333,-0.45000,0.00000,0,65,Qwen2.5-7B-Instruct
+long,ANS: long - short,120,1.00000,1.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-7B-Instruct
+long,IRR: long - short,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-7B-Instruct
+long,IRR_usd: long - short,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-7B-Instruct
+long,IRR_exp: long - short,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-7B-Instruct
+long,period_near: long - short,120,0.01667,0.01667,0.00000,-0.03333,0.03333,1.00000,2,2,Qwen2.5-7B-Instruct
+long,metric_near: long - short,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-7B-Instruct
+long,entity_near: long - short,120,0.02500,0.00833,0.01667,0.00000,0.04167,0.50000,2,0,Qwen2.5-7B-Instruct
+long,scope_near: long - short,120,0.89167,0.85000,0.04167,-0.01667,0.10000,0.26685,9,4,Qwen2.5-7B-Instruct
+lexical,period_near_syn - period_near,120,0.03333,0.04167,-0.00833,-0.04167,0.01667,1.00000,1,2,Qwen2.5-3B-Instruct-4bit
+lexical,entity_near_syn - entity_near,120,0.00000,0.01667,-0.01667,-0.04167,0.00000,0.50000,0,2,Qwen2.5-3B-Instruct-4bit
+lexical,scope_near_syn - scope_near,120,0.36667,0.98333,-0.61667,-0.70000,-0.53333,0.00000,0,74,Qwen2.5-3B-Instruct-4bit
+lexical,ANS_syn - ANS,120,0.98333,1.00000,-0.01667,-0.04167,0.00000,0.50000,0,2,Qwen2.5-3B-Instruct-4bit
+lexical,LEX_tax - IRR_usd,120,0.10000,0.00000,0.10000,0.05000,0.15833,0.00049,12,0,Qwen2.5-3B-Instruct-4bit
+lexical,LEX_div - IRR_usd,120,0.05833,0.00000,0.05833,0.01667,0.10833,0.01562,7,0,Qwen2.5-3B-Instruct-4bit
+lexical,period_near_syn - IRR_usd,120,0.03333,0.00000,0.03333,0.00833,0.06667,0.12500,4,0,Qwen2.5-3B-Instruct-4bit
+lexical,entity_near_syn - IRR_usd,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct-4bit
+lexical,scope_near_syn - IRR_usd,120,0.36667,0.00000,0.36667,0.28333,0.45833,0.00000,44,0,Qwen2.5-3B-Instruct-4bit
+qualifier,scope_near_end - scope_near,120,0.82500,0.98333,-0.15833,-0.22500,-0.09167,0.00000,0,19,Qwen2.5-3B-Instruct-4bit
+presence,IRR (vs 0),120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct-4bit
+presence,IRR_usd (vs 0),120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct-4bit
+presence,IRR_exp (vs 0),120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct-4bit
+quantization,ANS: 4bit - fp16,120,1.00000,1.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct-4bit
+quantization,IRR: 4bit - fp16,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct-4bit
+quantization,IRR_usd: 4bit - fp16,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct-4bit
+quantization,IRR_exp: 4bit - fp16,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct-4bit
+quantization,period_near: 4bit - fp16,120,0.04167,0.01667,0.02500,0.00000,0.05833,0.25000,3,0,Qwen2.5-3B-Instruct-4bit
+quantization,period_far: 4bit - fp16,120,0.02500,0.00833,0.01667,0.00000,0.04167,0.50000,2,0,Qwen2.5-3B-Instruct-4bit
+quantization,metric_near: 4bit - fp16,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct-4bit
+quantization,metric_far: 4bit - fp16,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct-4bit
+quantization,entity_near: 4bit - fp16,120,0.01667,0.05833,-0.04167,-0.08333,-0.00833,0.06250,0,5,Qwen2.5-3B-Instruct-4bit
+quantization,entity_far: 4bit - fp16,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct-4bit
+quantization,scope_near: 4bit - fp16,120,0.98333,0.95000,0.03333,0.00000,0.07500,0.21875,5,1,Qwen2.5-3B-Instruct-4bit
+quantization,scope_far: 4bit - fp16,120,0.81667,0.65000,0.16667,0.10000,0.24167,0.00001,21,1,Qwen2.5-3B-Instruct-4bit
+quantization,scope_near_end: 4bit - fp16,120,0.82500,0.81667,0.00833,-0.05833,0.07500,1.00000,9,8,Qwen2.5-3B-Instruct-4bit
+quantization,ANS_syn: 4bit - fp16,120,0.98333,0.98333,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct-4bit
+quantization,period_near_syn: 4bit - fp16,120,0.03333,0.01667,0.01667,0.00000,0.04167,0.50000,2,0,Qwen2.5-3B-Instruct-4bit
+quantization,entity_near_syn: 4bit - fp16,120,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0,0,Qwen2.5-3B-Instruct-4bit
+quantization,scope_near_syn: 4bit - fp16,120,0.36667,0.36667,0.00000,-0.05833,0.05833,1.00000,6,6,Qwen2.5-3B-Instruct-4bit
+quantization,LEX_tax: 4bit - fp16,120,0.10000,0.05833,0.04167,0.00833,0.08333,0.06250,5,0,Qwen2.5-3B-Instruct-4bit
+quantization,LEX_div: 4bit - fp16,120,0.05833,0.08333,-0.02500,-0.05000,0.00000,0.25000,0,3,Qwen2.5-3B-Instruct-4bit

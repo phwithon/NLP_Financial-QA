@@ -1,0 +1,54 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Default question & Qwen-1.5B & Qwen-3B & Qwen-7B & Granite-2B \\
+\midrule
+\textsc{Ans} (accuracy) & 100.0 [96.9, 100.0] & 100.0 [96.9, 100.0] & 100.0 [96.9, 100.0] & 100.0 [96.9, 100.0] \\
+\textsc{Irr}: shares outstanding & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] \\
+\textsc{Irr-Usd}: inventories & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] \\
+\textsc{Irr-Exp}: interest expense & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] \\
+Period near: previous year & 31.7 [24.0, 40.4] & 1.7 [0.5, 5.9] & 1.7 [0.5, 5.9] & 27.5 [20.3, 36.1] \\
+Period far: five years earlier & 10.8 [6.4, 17.7] & 0.8 [0.1, 4.6] & 0.0 [0.0, 3.1] & 13.3 [8.4, 20.6] \\
+Metric near: operating income & 0.8 [0.1, 4.6] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 2.5 [0.9, 7.1] \\
+Metric far: revenue & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] \\
+Entity near: subsidiary & 51.7 [42.8, 60.4] & 5.8 [2.9, 11.6] & 0.8 [0.1, 4.6] & 73.3 [64.8, 80.4] \\
+Entity far: unrelated company & 15.8 [10.4, 23.4] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 11.7 [7.1, 18.6] \\
+Scope near: fourth quarter & 90.8 [84.3, 94.8] & 95.0 [89.5, 97.7] & 85.0 [77.5, 90.3] & 100.0 [96.9, 100.0] \\
+Scope far: one segment & 96.7 [91.7, 98.7] & 65.0 [56.1, 72.9] & 47.5 [38.8, 56.4] & 100.0 [96.9, 100.0] \\
+Scope near, qualifier at the end & 96.7 [91.7, 98.7] & 81.7 [73.8, 87.6] & 54.2 [45.3, 62.8] & 85.0 [77.5, 90.3] \\
+\textsc{Ans}, ``net earnings'' & 91.7 [85.3, 95.4] & 98.3 [94.1, 99.5] & 95.0 [89.5, 97.7] & 100.0 [96.9, 100.0] \\
+Period near, ``net earnings'' & 15.8 [10.4, 23.4] & 1.7 [0.5, 5.9] & 0.0 [0.0, 3.1] & 12.5 [7.7, 19.6] \\
+Entity near, ``net earnings'' & 25.8 [18.8, 34.3] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 30.8 [23.3, 39.6] \\
+Scope near, ``net earnings'' & 56.7 [47.7, 65.2] & 36.7 [28.6, 45.6] & 20.8 [14.5, 28.9] & 78.3 [70.1, 84.8] \\
+Taxes on net income & 19.2 [13.1, 27.1] & 5.8 [2.9, 11.6] & 0.0 [0.0, 3.1] & 24.2 [17.4, 32.6] \\
+Dividends paid out of net income & 25.0 [18.1, 33.4] & 8.3 [4.6, 14.7] & 0.0 [0.0, 3.1] & 28.3 [21.0, 37.0] \\
+\midrule
+\emph{Explicit question} \\
+\midrule
+\textsc{Ans} (accuracy) & 87.5 [80.4, 92.3] & 97.5 [92.9, 99.1] & 100.0 [96.9, 100.0] & 90.8 [84.3, 94.8] \\
+\textsc{Irr-Usd}: inventories & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] \\
+Period near: previous year & 16.7 [11.1, 24.3] & 0.8 [0.1, 4.6] & 0.8 [0.1, 4.6] & 8.3 [4.6, 14.7] \\
+Metric near: operating income & 0.8 [0.1, 4.6] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 1.7 [0.5, 5.9] \\
+Entity near: subsidiary & 25.0 [18.1, 33.4] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 30.8 [23.3, 39.6] \\
+Scope near: fourth quarter & 12.5 [7.7, 19.6] & 0.8 [0.1, 4.6] & 0.0 [0.0, 3.1] & 34.2 [26.3, 43.0] \\
+Scope near, qualifier at the end & 3.3 [1.3, 8.3] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 22.5 [15.9, 30.8] \\
+Scope far: one segment & 47.5 [38.8, 56.4] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 34.2 [26.3, 43.0] \\
+\midrule
+\emph{Default question, 12-fact notes} \\
+\midrule
+\textsc{Ans} (accuracy) & 100.0 [96.9, 100.0] & 100.0 [96.9, 100.0] & 100.0 [96.9, 100.0] & 100.0 [96.9, 100.0] \\
+\textsc{Irr}: shares outstanding & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] \\
+\textsc{Irr-Usd}: inventories & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] \\
+\textsc{Irr-Exp}: interest expense & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 5.8 [2.9, 11.6] \\
+Period near: previous year & 60.0 [51.1, 68.3] & 18.3 [12.4, 26.2] & 1.7 [0.5, 5.9] & 80.8 [72.9, 86.9] \\
+Metric near: operating income & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 0.0 [0.0, 3.1] & 10.0 [5.8, 16.7] \\
+Entity near: subsidiary & 80.0 [72.0, 86.2] & 6.7 [3.4, 12.6] & 2.5 [0.9, 7.1] & 80.8 [72.9, 86.9] \\
+Scope near: fourth quarter & 78.3 [70.1, 84.8] & 84.2 [76.6, 89.6] & 89.2 [82.3, 93.6] & 99.2 [95.4, 99.9] \\
+\bottomrule
+\end{tabular}}
+\caption{Substitution rates (accuracy for \ans{}) with Wilson 95\% intervals, \instructed{} prompt, 120 items per cell.}
+\label{tab:wilson}
+\end{table*}

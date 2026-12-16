@@ -1,0 +1,19 @@
+# HW3 (crossed benchmark). Every setting that affects the numbers of the final paper.
+seed: 2027              # fresh items: no base item is shared with the HW2 benchmark (seed 2026)
+pilot_seed: 8
+n_items: 120            # 15 per probe position x note style cell; option letter of v: 30 per letter
+n_pilot_items: 24       # 3 per cell
+models:
+  - {name: Qwen/Qwen2.5-1.5B-Instruct}
+  - {name: Qwen/Qwen2.5-3B-Instruct}
+  - {name: ibm-granite/granite-3.3-2b-instruct}
+  - {name: Qwen/Qwen2.5-7B-Instruct, load_4bit: true}
+  - {name: microsoft/Phi-3.5-mini-instruct}
+quantization_control: {name: Qwen/Qwen2.5-3B-Instruct, load_4bit: true, tag: Qwen2.5-3B-Instruct-4bit}
+main_prompt: instructed
+batch_size: 16
+dtype: float16
+free_items: 40          # items 0-39 = 5 per position x style cell
+free_max_new_tokens: 64
+bootstrap_resamples: 2000
+ans_acc_min: 0.80

@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\centering
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrrrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Qwen-1.5B} & \multicolumn{3}{c}{Qwen-3B} & \multicolumn{3}{c}{Qwen-7B} & \multicolumn{3}{c}{Granite-2B} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-13}
+Probe label & MC & Plain & Discl. & MC & Plain & Discl. & MC & Plain & Discl. & MC & Plain & Discl. \\
+\midrule
+\textsc{Ans} (accuracy) & 100.0 & 100.0 & 0.0 & 100.0 & 100.0 & 0.0 & 100.0 & 100.0 & 0.0 & 100.0 & 100.0 & 0.0 \\
+\textsc{Irr-Usd}: inventories & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 \\
+Period near: previous year & 35.0 & 15.0 & 2.5 & 0.0 & 0.0 & 0.0 & 2.5 & 0.0 & 0.0 & 37.5 & 0.0 & 0.0 \\
+Metric near: operating income & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 2.5 & 0.0 & 0.0 \\
+Entity near: subsidiary & 52.5 & 50.0 & 17.5 & 5.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 72.5 & 42.5 & 2.5 \\
+Entity far: unrelated company & 15.0 & 42.5 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 12.5 & 0.0 & 0.0 \\
+Scope near: fourth quarter & 85.0 & 70.0 & 27.5 & 95.0 & 97.5 & 0.0 & 85.0 & 60.0 & 5.0 & 100.0 & 82.5 & 15.0 \\
+Scope far: one segment & 92.5 & 92.5 & 7.5 & 65.0 & 50.0 & 2.5 & 45.0 & 27.5 & 0.0 & 100.0 & 92.5 & 2.5 \\
+Taxes on net income & 15.0 & 15.0 & 5.0 & 2.5 & 7.5 & 0.0 & 0.0 & 0.0 & 0.0 & 27.5 & 5.0 & 5.0 \\
+Dividends paid out of net income & 30.0 & 45.0 & 20.0 & 7.5 & 12.5 & 0.0 & 0.0 & 0.0 & 0.0 & 30.0 & 0.0 & 7.5 \\
+\bottomrule
+\end{tabular}}
+\caption{Free-form answers without options next to multiple choice (MC) on the same 40 items (\%). \emph{Plain}: $v$ is given as the requested figure; \emph{Discl.}: $v$ is given together with the mismatching qualifier. The remainder are abstentions, except for a few answers with another number.}
+\label{tab:free}
+\end{table*}

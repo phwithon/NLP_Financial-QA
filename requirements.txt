@@ -6,3 +6,5 @@ pandas>=2.0
 matplotlib>=3.8
 pyyaml>=6.0
 tqdm>=4.66
+scipy>=1.11
+bitsandbytes>=0.46   # 4-bit models in run3.py
