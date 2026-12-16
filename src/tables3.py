@@ -65,7 +65,8 @@ def main():
     tab("t_tests", "@{}l" + "r" * n + "@{}", rows,
         "H1 (near $-$ \\irr{}) and H2 (near $-$ far), in percentage points with 95\\% bootstrap intervals (default question, \\instructed{}). "
         "$^{*}$: exact McNemar test significant after Holm correction over the eight tests of a model. "
-        "$^{\\dagger}$: the unadjusted interval excludes zero but the corrected test is not significant.", "tab:tests", wide=True, fit=False)
+        "$^{\\dagger}$: the unadjusted interval excludes zero but the corrected test is not significant. "
+        "Where all items agree, bootstrap intervals have no width (cf.\\ Table~\\ref{tab:wilson}).", "tab:tests", wide=True, fit=False)
     # lexical
     C = c.set_index(["model", "contrast"])
     rows = [" & " + " & ".join(SHORT[m] for m in M), "\\midrule", f"\\multicolumn{{{n + 1}}}{{@{{}}l}}{{\\emph{{Phrase removed: ``net income'' $\\rightarrow$ ``net earnings''}}}}"]
@@ -86,6 +87,11 @@ def main():
     tab("t_free", "@{}l" + "rrr" * n + "@{}", rows,
         "Free-form answers without options next to multiple choice (MC) on the same 40 items (\\%). \\emph{Plain}: $v$ is given as the requested figure; "
         "\\emph{Discl.}: $v$ is given together with the mismatching qualifier. The remainder are abstentions, except for a few answers with another number.", "tab:free", wide=True)
+    rows = ["Probe label & " + " & ".join(SHORT[m] for m in M), "\\midrule"]
+    for x in [f"{a}_{l}" for a in AXES for l in ("near", "far")] + ["scope_near_end", "scope_near_syn", "LEX_tax", "LEX_div"]:
+        q_ = {"scope_near_end": "Scope near, at the end", "scope_near_syn": "Scope near, ``net earnings''", "LEX_tax": "Taxes on net income", "LEX_div": "Dividends paid out of \\ldots"}.get(x, LAB.get(x))
+        rows.append(q_ + " & " + " & ".join((lambda z: f"{P(z.plain / z.n)} [{P(z.plain_lo)}, {P(z.plain_hi)}]")(F.loc[(m, x)]) for m in M))
+    tab("t_freeci", "@{}l" + "r" * n + "@{}", rows, "Plain substitution in free-form answers (\\%) with Wilson 95\\% intervals, 40 items per cell.", "tab:freeci", size="\\footnotesize")
     # randomly drawn free-form answers (no manual selection)
     L = rd("freeform_labels"); L = L[L.condition.isin([f"{a}_{l}" for a in AXES for l in ("near", "far")])]
     ex = [L[(L.model == m) & (L.label == "plain")].sample(1, random_state=2027) for m in M]
@@ -114,7 +120,8 @@ def main():
     if N:
         rows = ["Probe label & " + " & ".join(SHORT[m] for m in N), "\\midrule"] + [f"{LAB[x]} & " + " & ".join(P(Z.loc[(m, "short", "neutral", x)]["sub"]) + " / " + P(Z.loc[(m, "short", "instructed", x)]["sub"]) for m in N)
                 for x in ["ANS", "IRR", "IRR_usd"] + [f"{a}_{l}" for a in AXES for l in ("near", "far")]]
-        tab("t_neutral", "@{}l" + "r" * len(N) + "@{}", rows, "Prompt ablation: substitution rate (\\%) under \\neutral{} / \\instructed{} (default question).", "tab:neutral")
+        tab("t_neutral", "@{}l" + "r" * len(N) + "@{}", rows, "Prompt ablation: substitution rate (\\%) under \\neutral{} / \\instructed{} (default question), 120 items per rate. "
+            "Wilson 95\\% intervals are [0.0, 3.1] at 0\\% and [96.9, 100.0] at 100\\%.", "tab:neutral")
     g = rd("glmm"); g = g[(g.prompt == "instructed") & g.model.isin(M)]
     G, rows = g.set_index(["model", "term"]), ["Term & " + " & ".join(SHORT[m] for m in M), "\\midrule"]
     nm = lambda x: x.replace("cond:", "").replace("_", " ").replace("style:list-prose", "list vs.\\ prose").replace("contrast:", "contrast: ").replace("position:", "position ").replace("letter:", "letter ").replace("near-far", "near $-$ far")

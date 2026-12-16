@@ -68,7 +68,7 @@ python src/run3.py --quant-control --neutral-for 4   # 4-bit control, prompt abl
 | H1 / H2 tests | `t_tests.tex`, `tests.csv` |
 | Default vs. explicit question | `fig_question.pdf`, `contrasts.csv` |
 | Lexical-cue controls | `t_lex.tex`, `contrasts.csv` |
-| Free-form answers and examples | `t_free.tex`, `t_examples.tex`, `freeform.csv` |
+| Free-form answers and examples | `t_free.tex`, `t_freeci.tex`, `t_examples.tex`, `freeform.csv` |
 | Prompt ablation, mixed-effects regression | `t_neutral.tex`, `t_glmm.tex`, `glmm.csv` |
 | 4-bit control (Qwen2.5-3B) | `quantization.csv` |
 
